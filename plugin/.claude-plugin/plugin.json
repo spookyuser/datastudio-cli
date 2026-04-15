@@ -1,0 +1,5 @@
+{
+  "name": "datastudio-cli",
+  "version": "0.2.0",
+  "description": "Claude Code skills for driving the datastudio CLI: general dashboard querying/exploration (datastudio-cli) and QA against a source Excel (datastudio-qa)."
+}

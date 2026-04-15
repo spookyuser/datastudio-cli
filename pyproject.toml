@@ -1,0 +1,20 @@
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[project]
+dependencies = ["httpx>=0.28.1", "openpyxl>=3.1.5", "typer>=0.24.1"]
+description = "CLI bootstrap for Looker / Data Studio dashboard sessions."
+name = "datastudio-cli"
+readme = "README.md"
+requires-python = ">=3.11"
+version = "0.1.0"
+
+[project.scripts]
+datastudio = "datastudio.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/datastudio"]
+
+[dependency-groups]
+dev = ["pytest>=9.0.2"]

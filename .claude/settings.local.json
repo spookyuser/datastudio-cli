@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(agent-browser:*)",
+      "Skill(agent-browser)",
+      "Bash(bash:*)",
+      "Bash(python -m scripts.aggregate_benchmark /Users/caleb/Developer/datastudio-cli/plugin/skills/datastudio-cli-workspace/iteration-1 --skill-name datastudio-cli)",
+      "Bash(FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch --force --index-filter 'git rm --cached --ignore-unmatch plugin/skills/datastudio-cli/evals/evals.json' HEAD~2..HEAD)",
+      "Bash(gh repo *)"
+    ]
+  }
+}
