@@ -10,12 +10,31 @@ Includes Claude Code plugin (`plugin/`) — `datastudio-qa`  to verify dashboard
 2. **Dashboard URL** — Looker Studio reporting URL shared with anonymous viewers.
 3. *(Optional, for QA)* Source `.xlsx` dashboard built from.
 
-## Claude Code plugin
+## Installing the skills
 
-QA workflow packaged in `plugin/`. Install so Claude can drive CLI:
+Skills live in `plugin/skills/` and work with any agent that supports the Claude `SKILL.md` format (Claude Code, Cursor, Codex, OpenCode, Cline, Gemini CLI, Copilot, Windsurf, and others).
 
-- **From the marketplace**: `/plugin marketplace add spookyuser/datastudio-cli` then `/plugin install datastudio-cli@datastudio-cli`.
-- **Local dev**: launch Claude Code with `claude --plugin-dir ./plugin` from repo root.
+**With `npx skills` (any supported agent)** — see [vercel-labs/skills](https://github.com/vercel-labs/skills):
+
+```bash
+# install both skills globally for Claude Code
+npx skills add spookyuser/datastudio-cli -g -a claude-code -y
+
+# or target a different agent (cursor, codex, gemini-cli, ...)
+npx skills add spookyuser/datastudio-cli -g -a cursor -y
+
+# pick a single skill
+npx skills add spookyuser/datastudio-cli --skill datastudio-qa -g -a claude-code -y
+```
+
+**Claude Code plugin (marketplace)**:
+
+```
+/plugin marketplace add spookyuser/datastudio-cli
+/plugin install datastudio-cli@datastudio-cli
+```
+
+**Local dev**: launch Claude Code with `claude --plugin-dir ./plugin` from repo root.
 
 Once loaded, prompts like these auto-trigger `datastudio-qa` skill:
 
