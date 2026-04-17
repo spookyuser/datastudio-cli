@@ -9,7 +9,8 @@ This skill is for *using* a Looker Studio dashboard through the CLI — extracti
 
 ## Prerequisites
 
-- `datastudio` CLI on `PATH`. If `datastudio --help` fails, install with `uv tool install git+https://github.com/spookyuser/datastudio-cli` and then stop and confirm with the user before continuing — don't silently assume the install succeeded.
+- `datastudio` CLI on `PATH`. If `datastudio --help` fails, install with `uv tool install git+https://github.com/spookyuser/datastudio-cli`, then stop and confirm with the user before continuing — don't silently assume the install succeeded.
+- `uv` on `PATH` (required for the install above). If `uv --version` fails, stop and ask the user to install it from https://docs.astral.sh/uv/getting-started/installation/ — do not try to install `uv` yourself or fall back to `pip`/`pipx`.
 - A Looker Studio reporting URL shared with anonymous viewers. No auth or API keys.
 - A working directory — session state persists in `./.datastudio/`, so run commands from the same place each time.
 

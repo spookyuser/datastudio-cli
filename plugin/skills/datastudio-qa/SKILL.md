@@ -10,6 +10,7 @@ The goal is to catch drift between what the dashboard displays and what the sour
 ## Prerequisites
 
 - `datastudio` CLI installed and on `PATH` (install once with `uv tool install git+https://github.com/spookyuser/datastudio-cli`). If `datastudio --help` fails, stop and ask the user to install it before proceeding.
+- `uv` on `PATH` (required for the install above). If `uv --version` fails, stop and ask the user to install it from https://docs.astral.sh/uv/getting-started/installation/ — do not try to install `uv` yourself or fall back to `pip`/`pipx`.
 - A source `.xlsx` file available locally. Ask the user for the filename if you cannot find one in the working directory — `.xlsx` files are often gitignored.
 - A Looker Studio reporting URL that is shared with anonymous viewers.
 
