@@ -1,0 +1,14 @@
+{
+  "name": "datastudio-cli",
+  "owner": {
+    "name": "spookyuser",
+    "url": "https://github.com/spookyuser"
+  },
+  "plugins": [
+    {
+      "name": "datastudio-cli",
+      "source": "./plugin",
+      "description": "Claude Code skills for driving the datastudio CLI: general dashboard querying/exploration (datastudio-cli) and QA against a source Excel (datastudio-qa)."
+    }
+  ]
+}

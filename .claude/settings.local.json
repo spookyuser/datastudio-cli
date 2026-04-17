@@ -1,5 +1,0 @@
-{
-  "permissions": {
-    "allow": ["Bash(agent-browser:*)", "Skill(agent-browser)", "Bash(bash:*)"]
-  }
-}
