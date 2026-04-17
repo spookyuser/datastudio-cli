@@ -36,6 +36,18 @@ npx skills add spookyuser/datastudio-cli --skill datastudio-qa -g -a claude-code
 
 **Local dev**: launch Claude Code with `claude --plugin-dir ./plugin` from repo root.
 
+### Skip the approval prompts (Claude Code)
+
+Claude Code asks before each `datastudio` call unless you pre-approve. Add this to `~/.claude/settings.json` (or the project's `.claude/settings.json`):
+
+```json
+{
+  "permissions": {
+    "allow": ["Bash(datastudio:*)"]
+  }
+}
+```
+
 Once loaded, prompts like these auto-trigger `datastudio-qa` skill:
 
 - "QA the dashboard against the Excel"
