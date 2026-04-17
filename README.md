@@ -14,8 +14,8 @@ Includes Claude Code plugin (`plugin/`) — `datastudio-qa`  to verify dashboard
 
 QA workflow packaged in `plugin/`. Install so Claude can drive CLI:
 
+- **From the marketplace**: `/plugin marketplace add spookyuser/datastudio-cli` then `/plugin install datastudio-cli@datastudio-cli`.
 - **Local dev**: launch Claude Code with `claude --plugin-dir ./plugin` from repo root.
-- **As a plugin**: `/plugin install` pointing at `plugin/` (or published copy).
 
 Once loaded, prompts like these auto-trigger `datastudio-qa` skill:
 
